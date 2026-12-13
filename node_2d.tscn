@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://73m8jrnufhf4"]
+
+[ext_resource type="Script" uid="uid://cl4phtxqvnxmi" path="res://new folder/area_2d.gd" id="1_wtcfe"]
+
+[node name="Area2D" type="Area2D" unique_id=1862339907]
+script = ExtResource("1_wtcfe")
+
+[node name="Timer" type="Timer" parent="." unique_id=1168391774]
+wait_time = 0.6
